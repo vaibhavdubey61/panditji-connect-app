@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /login
+Disallow: /request
+Disallow: /bids
+Disallow: /onboarding/pandit
+Disallow: /inbox
+Disallow: /account
+Disallow: /auth-callback
+
+Sitemap: https://panditjiconnect.com/sitemap.xml
