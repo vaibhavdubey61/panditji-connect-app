@@ -40,7 +40,7 @@
 
   <main>
     <div class="card">
-      <a class="btn" href="https://github.com/vaibhavdubey61/panditji-connect-app/releases/latest/download/PanditJi-Connect.apk">📥 ऐप डाउनलोड करें (Android)</a>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.panditjiconnect.app">📥 Google Play से इंस्टॉल करें</a>
       <p class="meta" id="ver">Android 7 और उससे ऊपर • मुफ़्त</p>
       <p class="meta"><a href="/">🌐 या वेबसाइट पर ही पूजा बुक करें — panditjiconnect.com</a></p>
     </div>
@@ -48,29 +48,19 @@
     <div class="card">
       <h2>📲 इंस्टॉल कैसे करें</h2>
       <ol>
-        <li>ऊपर का बटन दबाएँ — फ़ाइल डाउनलोड होगी।<span class="en">Tap the button above to download.</span></li>
-        <li>डाउनलोड पूरा होने पर फ़ाइल खोलें।<span class="en">Open the downloaded file.</span></li>
-        <li>अगर फ़ोन पूछे “अज्ञात ऐप्स इंस्टॉल करने की अनुमति” — <b>अनुमति दें</b>।<span class="en">If asked, allow “Install unknown apps” for your browser.</span></li>
+        <li>ऊपर का बटन दबाएँ — Google Play Store खुलेगा।<span class="en">Tap the button above to open Google Play.</span></li>
         <li><b>इंस्टॉल</b> दबाएँ, फिर ऐप खोलें। 🙏<span class="en">Tap Install, then open the app.</span></li>
+        <li>ऐप पहले से है? <b>अपडेट</b> दबाएँ। पुराना ऐप हटाने की ज़रूरत नहीं है।<span class="en">Already have the app? Tap Update. You don't need to remove the old app.</span></li>
       </ol>
     </div>
 
     <div class="note">
-      🔒 यह ऐप सीधे PanditJi Connect टीम से है। जल्द ही Google Play Store पर भी आएगा। नया वर्ज़न आने पर ऐप खुद बताएगा।
-      <span class="en">This app comes directly from the PanditJi Connect team and will soon be on the Play Store. The app tells you when a new version is available.</span>
+      🔒 ऐप अब Google Play Store पर है। नए वर्ज़न वहीं से मिलेंगे।
+      <span class="en">The app is now on Google Play. New versions will come from there.</span>
     </div>
   </main>
 
   <footer>© PanditJi Connect</footer>
 
-  <script>
-    // Show the latest version number (public GitHub API, no tracking).
-    fetch('https://api.github.com/repos/vaibhavdubey61/panditji-connect-app/releases/latest')
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (j) {
-        if (j && j.tag_name) document.getElementById('ver').textContent = 'वर्ज़न ' + j.tag_name.replace(/^v/, '') + ' • Android 7+ • मुफ़्त';
-      })
-      .catch(function () {});
-  </script>
 </body>
 </html>
